@@ -46,8 +46,7 @@ I’m particularly interested in building generalizable agents that can reason, 
 
 ### Ongoing Projects
 
-- 🤖 **Tactile Robot-Use Agents** — Research Assistant @ Zhejiang University, advised by [Dr. Linchao Zhu](https://ffmpbgrnn.github.io/) (Dec 2026 – Present)<br>
-  Studying how tactile sensing can strengthen physical reasoning in vision-language-model-based robot agents; reproducing prior robot-use agent methods in simulation and on a physical robot arm, and surveying tactile VLM benchmarks.
+- 🤖 **Tactile Robot-Use Agents** — Research Assistant @ Zhejiang University, advised by [Dr. Linchao Zhu](https://ffmpbgrnn.github.io/) (Dec 2026 – Present)
 - 🧠 **Agent Memory** — Graduate Student Researcher, Wan Lab @ Columbia University, advised by [Prof. Zishen Wan](https://zishenwan.github.io/) (Nov 2026 – Present)
 - 🖥️ **Computer-Use Agents** — Remote Research Collaborator, Prof. Huan Sun's group @ The Ohio State University, advised by [Prof. Huan Sun](https://cse.osu.edu/people/sun.397) (Nov 2026 – Present)
 
