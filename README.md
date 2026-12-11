@@ -13,7 +13,7 @@
   <a href="https://scholar.google.com/citations?user=yR55AfsAAAAJ" target="_blank">
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
-  <a href="https://www.linkedin.com/in/zhenhao-zhang-uofr/" target="_blank">
+  <a href="https://www.linkedin.com/in/zhenhao-zhang-columbia-university/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://huggingface.co/ZHEN-04" target="_blank">
@@ -44,14 +44,23 @@ I’m particularly interested in building generalizable agents that can reason, 
 
 ## 📄 Research
 
+### Ongoing Projects
+
+- 🤖 **Tactile Robot-Use Agents** — Research Assistant @ Zhejiang University, advised by [Dr. Linchao Zhu](https://ffmpbgrnn.github.io/) (Dec 2026 – Present)<br>
+  Studying how tactile sensing can strengthen physical reasoning in vision-language-model-based robot agents; reproducing prior robot-use agent methods in simulation and on a physical robot arm, and surveying tactile VLM benchmarks.
+- 🧠 **Agent Memory** — Graduate Student Researcher, Wan Lab @ Columbia University, advised by [Prof. Zishen Wan](https://zishenwan.github.io/) (Nov 2026 – Present)
+- 🖥️ **Computer-Use Agents** — Remote Research Collaborator, Prof. Huan Sun's group @ The Ohio State University, advised by [Prof. Huan Sun](https://cse.osu.edu/people/sun.397) (Nov 2026 – Present)
+
+### Publications
+
 **CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs**<br>
 **Zhenhao Zhang**\*, Zhaoyu Fan, Haohan Ying, Jingwen Hu, Hancen Fan, Junhao Zhou, Zitian Chen, Linchao Zhu†<br>
 <sub>(\*Project lead, †Corresponding author)</sub><br>
-<sub>arXiv 2026 · Under review</sub> &nbsp; [[Project]](https://github.com/X0X0X00/CaptchaArena) [[Dataset]](https://huggingface.co/datasets/ZHEN-04/CaptchaArena)
+<sub>arXiv 2026 · Submitted to ICLR 2027</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2609.31957) [[Project]](https://github.com/X0X0X00/CaptchaArena) [[Dataset]](https://huggingface.co/datasets/ZHEN-04/CaptchaArena)
 
 **SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents**<br>
 Yang Wan, **Zhenhao Zhang**, Jierui Wang, Linchao Zhu<br>
-<sub>arXiv 2026</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2607.23263) [[Project]](https://github.com/ZJUSCL/SeekJudge)
+<sub>arXiv 2026 · Submitted to ICLR 2027</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2607.23263) [[Project]](https://github.com/ZJUSCL/SeekJudge)
 
 **Mitigating Conversational Inertia in Multi-Turn Agents**<br>
 Yang Wan, Zheng Cao, **Zhenhao Zhang**, Zhengwen Zeng, Shuheng Shen, Changhua Meng, Linchao Zhu<br>
