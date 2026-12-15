@@ -52,6 +52,14 @@ I’m particularly interested in building generalizable agents that can reason, 
 
 ### Publications
 
+**Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training**<br>
+**Zhenhao Zhang**, Shuang Feng, Xinyi Yang<br>
+<sub>arXiv 2026</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2612.19411) [[Project]](https://github.com/X0X0X00/beyond-the-reward-curve)
+
+**One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines**<br>
+**Zhenhao Zhang**, Hancen Fan, Xinyi Yang<br>
+<sub>arXiv 2026</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2612.19439)
+
 **CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs**<br>
 **Zhenhao Zhang**\*, Zhaoyu Fan, Haohan Ying, Jingwen Hu, Hancen Fan, Junhao Zhou, Zitian Chen, Linchao Zhu†<br>
 <sub>(\*Project lead, †Corresponding author)</sub><br>
