@@ -63,7 +63,7 @@ I’m particularly interested in building generalizable agents that can reason, 
 **CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs**<br>
 **Zhenhao Zhang**\*, Zhaoyu Fan, Haohan Ying, Jingwen Hu, Hancen Fan, Junhao Zhou, Zitian Chen, Linchao Zhu†<br>
 <sub>(\*Project lead, †Corresponding author)</sub><br>
-<sub>arXiv 2026 · Submitted to ICLR 2027</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2609.31957) [[Project]](https://github.com/X0X0X00/CaptchaArena) [[Dataset]](https://huggingface.co/datasets/ZHEN-04/CaptchaArena)
+<sub>ICLR 2027</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2609.31957) [[Project]](https://github.com/X0X0X00/CaptchaArena) [[Dataset]](https://huggingface.co/datasets/ZHEN-04/CaptchaArena)
 
 **SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents**<br>
 Yang Wan, **Zhenhao Zhang**, Jierui Wang, Linchao Zhu<br>
