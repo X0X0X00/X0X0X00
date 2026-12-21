@@ -67,7 +67,7 @@ I’m particularly interested in building generalizable agents that can reason, 
 
 **SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents**<br>
 Yang Wan, **Zhenhao Zhang**, Jierui Wang, Linchao Zhu<br>
-<sub>arXiv 2026 · Submitted to ICLR 2027</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2607.23263) [[Project]](https://github.com/ZJUSCL/SeekJudge)
+<sub>arXiv 2026</sub> &nbsp; [[Paper]](https://arxiv.org/abs/2607.23263) [[Project]](https://github.com/ZJUSCL/SeekJudge)
 
 **Mitigating Conversational Inertia in Multi-Turn Agents**<br>
 Yang Wan, Zheng Cao, **Zhenhao Zhang**, Zhengwen Zeng, Shuheng Shen, Changhua Meng, Linchao Zhu<br>
